@@ -13,7 +13,7 @@
 | 10 | O | ![10_redis_O_not_cashed](https://user-images.githubusercontent.com/91590293/184055840-b3f1e22b-1a51-486e-843f-2cb06a98a114.png) |
 | 10 | O - cached  | ![10_redis_O_cashed](https://user-images.githubusercontent.com/91590293/184055834-c40f87c5-9a8b-4e48-a66e-72914173cc6d.png) |
 
-1회 5회 10회 결과를 
+1회 5회 10회 결과에서 보다시피 캐시가
 
 100회 결과 csv비교
 ![100회_테스트](https://user-images.githubusercontent.com/91590293/184056654-53878ed7-44f4-4b15-a1df-7e41d28be24d.png)
